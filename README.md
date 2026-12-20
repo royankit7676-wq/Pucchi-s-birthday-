@@ -286,7 +286,7 @@
         <!-- ============ 📸 7 PHOTOS OF PUCCHI ============ -->
         <div class="photo-gallery">
             <div class="polaroid">
-                <img src="1st.jpg" 
+                <img src="photo1.jpg" 
                      alt="Pucchi - First memory"
                      onerror="this.onerror=null; this.src='https://placekitten.com/220/180?random=11'; this.nextElementSibling.style.display='block';">
                 <div class="caption">🎂 our beginning · 1st.jpg</div>
