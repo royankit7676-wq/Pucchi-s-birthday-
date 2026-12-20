@@ -266,7 +266,7 @@
             <span style="font-family: 'Special Elite'; margin: 0 5px;">birthday song</span>
             <audio controls autoplay loop>
                 <source src="happy-birthday.mp3" type="audio/mpeg">
-                <source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Scott_Gratton/Retro_Classics/Scott_Gratton_-_03_-_Swing_Swing_Paradise.mp3" type="audio/mpeg">
+                <source src="happy-birthday.mp3" type="audio/mpeg">
                 Your browser doesn't support the vintage audio element. 🎼
             </audio>
             <span style="margin-left: 5px;">🎶🎧</span>
