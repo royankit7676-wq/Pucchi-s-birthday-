@@ -294,7 +294,7 @@
             </div>
             
             <div class="polaroid">
-                <img src="photo6.jpg" 
+                <img src="photo2.jpg" 
                      alt="Pucchi - photo6"
                      onerror="this.onerror=null; this.src='https://placekitten.com/220/181?random=26'; this.nextElementSibling.style.display='block';">
                 <div class="caption">🌼 photo6.jpg · birthday girl</div>
@@ -313,7 +313,7 @@
                 <img src="photo4.jpg" 
                      alt="Pucchi dreamy"
                      onerror="this.onerror=null; this.src='https://placekitten.com/221/179?random=44'; this.nextElementSibling.style.display='block';">
-                <div class="caption">🍂 two years ago</div>
+                <div class="caption">🍂 fifteen years ago</div>
                 <div class="error-message">🌙</div>
             </div>
             
@@ -326,7 +326,7 @@
             </div>
             
             <div class="polaroid">
-                <img src="photo6b.jpg" 
+                <img src="photo6.jpg" 
                      alt="Pucchi vintage"
                      onerror="this.onerror=null; this.src='https://placekitten.com/222/178?random=63'; this.nextElementSibling.style.display='block';">
                 <div class="caption">🕰️ those eyes</div>
